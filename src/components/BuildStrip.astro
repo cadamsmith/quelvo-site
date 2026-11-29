@@ -19,7 +19,7 @@ const shipped = sections.filter((s) => s.status === 'shipped').length;
         sections.map((s) => (
           <li class={`step ${s.status}`}>
             <span class="icon" aria-hidden="true">{s.status === 'shipped' ? '✓' : '◌'}</span>
-            {s.status === 'shipped' ? <a href={`#${s.id}`}>{s.label}</a> : <span>{s.label}</span>}
+            {s.status === 'shipped' ? <a href={`/#${s.id}`}>{s.label}</a> : <span>{s.label}</span>}
             <span class="sr-only">{s.status === 'shipped' ? '(live)' : '(coming soon)'}</span>
           </li>
         ))
