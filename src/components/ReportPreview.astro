@@ -159,15 +159,6 @@ const stats = [
     border-bottom: 1px solid var(--line);
   }
 
-  @media (max-width: 36rem) {
-    .stat {
-      padding: 1.25rem 1rem !important;
-    }
-    .stat-note {
-      display: none;
-    }
-  }
-
   .stat {
     padding: 1.75rem 1.5rem;
     display: flex;
@@ -177,6 +168,15 @@ const stats = [
 
   .stat + .stat {
     border-left: 1px solid var(--line);
+  }
+
+  @media (max-width: 36rem) {
+    .stat {
+      padding: 1.25rem 1rem;
+    }
+    .stat-note {
+      display: none;
+    }
   }
 
   .stat-value {
