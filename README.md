@@ -27,7 +27,7 @@ npm run build     # static output in dist/
 ## Deploy
 
 Cloudflare Workers (static assets only, no Worker script), connected to this repo with Workers Builds. Build command
-`npm run build`, deploy command `npx wrangler deploy`; `wrangler.jsonc` points it at `dist/`. Node comes from `.nvmrc`.
+`npm run build`, deploy command `npx wrangler deploy`; `wrangler.jsonc` points it at `dist/`. Node comes from `.nvmrc`. Live at <https://quelvo.dev>.
 
 ## Licence
 
