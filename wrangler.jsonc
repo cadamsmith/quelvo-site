@@ -1,0 +1,8 @@
+// Cloudflare Workers serves the static build in dist/. No Worker script: assets only.
+{
+  "name": "quelvo-site",
+  "compatibility_date": "2026-11-28",
+  "assets": {
+    "directory": "./dist"
+  }
+}

@@ -26,8 +26,8 @@ npm run build     # static output in dist/
 
 ## Deploy
 
-Cloudflare Pages, connected to this repo: build command `npm run build`, output directory `dist`, with
-`NODE_VERSION=22`. Every pull request gets a preview deployment.
+Cloudflare Workers (static assets only, no Worker script), connected to this repo with Workers Builds. Build command
+`npm run build`, deploy command `npx wrangler deploy`; `wrangler.jsonc` points it at `dist/`. Node comes from `.nvmrc`.
 
 ## Licence
 
