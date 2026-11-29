@@ -1,0 +1,35 @@
+# quelvo-site
+
+The public site for Quelvo: legacy ASP.NET MVC 5 and Web Forms apps migrated to ASP.NET Core on .NET 10, with a
+replay that shows the new app behaves like the old one.
+
+This is **v0.1, a work in progress**. The build strip at the top of the page shows what is live and what is queued
+(case studies and the free blocker scan come next). Its status comes from `src/data/sections.ts`.
+
+## Develop
+
+Needs Node 22.23.4 or later (`.nvmrc`).
+
+```sh
+npm ci
+npm run dev       # local dev server
+npm run check     # astro check (types and templates)
+npm run build     # static output in dist/
+```
+
+## Rules for content
+
+- **Every number comes from a real run.** Today that is the eShopModernizing (MVC) replay; its numbers live in
+  `src/data/report.ts` with their source. No invented stats, logos, testimonials or benchmarks. A placeholder is
+  marked as a placeholder.
+- No customer code, no secrets. Nothing in this repo is confidential.
+
+## Deploy
+
+Cloudflare Pages, connected to this repo: build command `npm run build`, output directory `dist`, with
+`NODE_VERSION=22`. Every pull request gets a preview deployment.
+
+## Licence
+
+Code: [MIT](LICENSE). Content (copy, pricing, report text): © Quelvo, all rights reserved. See
+[CONTENT-LICENSE.md](CONTENT-LICENSE.md).

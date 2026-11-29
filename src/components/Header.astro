@@ -1,0 +1,81 @@
+---
+---
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="/" class="logo" aria-label="Quelvo home">
+      <span class="logo-mark" aria-hidden="true">q</span>quelvo
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#report">Sample report</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .top {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .top-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4rem;
+  }
+
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 1.125rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .logo-mark {
+    display: grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 6px;
+    background: var(--green);
+    color: #052e16;
+    font-size: 1rem;
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 0.25rem;
+  }
+
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 0.75rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9375rem;
+  }
+
+  nav a:hover {
+    color: var(--text);
+  }
+
+  @media (max-width: 40rem) {
+    nav li:not(:last-child) {
+      display: none;
+    }
+  }
+</style>
