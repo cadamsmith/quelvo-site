@@ -6,6 +6,9 @@ replay that shows the new app behaves like the old one.
 This is **v0.1, a work in progress**. The build strip at the top of the page shows what is live and what is queued
 (case studies and the free blocker scan come next). Its status comes from `src/data/sections.ts`.
 
+The strip tracks the site. The product's own status is the "early access" line in the hero
+(`src/components/Hero.astro`): keep it in step with what Quelvo can actually do, and change it when Web Forms replay ships.
+
 ## Develop
 
 Needs Node 22.23.4 or later (`.nvmrc`).

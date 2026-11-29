@@ -18,7 +18,7 @@ const sample = [
   <div class="wrap hero-grid">
     <div class="copy">
       <p class="tag mono">ASP.NET MVC 5 &amp; Web Forms → ASP.NET Core on .NET 10</p>
-      <h1>Your legacy app, on modern .NET. <span class="hl">Behaving exactly the same.</span></h1>
+      <h1>Your legacy app, on modern .NET. <span class="hl">Proven, request by request.</span></h1>
       <p class="sub">
         We migrate your .NET Framework web app, then prove it: we record real traffic on the old app, replay it
         against the new one, and show you every difference.
@@ -27,11 +27,15 @@ const sample = [
         <a class="btn btn-primary" href={links.contact}>Book an assessment</a>
         <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
       </div>
+      <p class="status">
+        <span class="status-tag mono">early access</span>
+        MVC 5 migrations are verified by replay today. Web Forms replay is in progress.
+      </p>
     </div>
 
     <figure class="replay" aria-labelledby="replay-caption">
       <div class="replay-head mono">
-        <span>legacy <small>.NET Framework · IIS</small></span>
+        <span>legacy <small>.NET Framework · IIS Express</small></span>
         <span>migrated <small>.NET 10 · Kestrel</small></span>
       </div>
       <ul class="replay-rows mono">
@@ -40,7 +44,7 @@ const sample = [
             <li>
               <code>{r}</code>
               <span class="match">
-                <span aria-hidden="true">✓</span> match
+                <span aria-hidden="true">✓</span> no open diff
               </span>
             </li>
           ))
@@ -108,6 +112,25 @@ const sample = [
     flex-wrap: wrap;
     gap: 0.75rem;
     margin-top: 2rem;
+  }
+
+  .status {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.625rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    max-width: 38rem;
+  }
+
+  .status-tag {
+    color: var(--amber);
+    border: 1px solid rgb(251 191 36 / 0.4);
+    border-radius: 999px;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.75rem;
   }
 
   .replay {

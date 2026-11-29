@@ -8,10 +8,10 @@ const shipped = sections.filter((s) => s.status === 'shipped').length;
   <div class="strip-inner">
     <p class="job">
       <span class="dot" aria-hidden="true"></span>
-      <span class="job-name">build</span>
+      <span class="job-name">site build</span>
       <span class="job-state">running</span>
       <span class="sep" aria-hidden="true">▸</span>
-      <span class="ver">site {siteVersion}</span>
+      <span class="ver">{siteVersion}</span>
     </p>
 
     <ol class="steps">
@@ -27,7 +27,7 @@ const shipped = sections.filter((s) => s.status === 'shipped').length;
     </ol>
 
     <p class="count">
-      <span class="count-num">{shipped}/{sections.length}</span> live<span class="count-rest">, rest queued</span>
+      <span class="count-num">{shipped}/{sections.length}</span> sections live<span class="count-rest">, rest queued</span>
     </p>
   </div>
   <div class="progress" aria-hidden="true">
