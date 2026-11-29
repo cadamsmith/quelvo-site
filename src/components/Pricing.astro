@@ -1,5 +1,5 @@
 ---
-import { offers, ongoing } from '../data/pricing';
+import { offers } from '../data/pricing';
 import { links } from '../data/links';
 ---
 
@@ -28,14 +28,6 @@ import { links } from '../data/links';
         ))
       }
     </ul>
-
-    <div class="ongoing">
-      <div>
-        <h3>{ongoing.name}</h3>
-        <p class="detail">{ongoing.detail}</p>
-      </div>
-      <p class="price mono">{ongoing.price}</p>
-    </div>
   </div>
 </section>
 
@@ -106,17 +98,5 @@ import { links } from '../data/links';
     margin-top: auto;
     align-self: flex-start;
     margin-block-start: 1rem;
-  }
-
-  .ongoing {
-    margin-top: 1rem;
-    border: 1px dashed var(--line);
-    border-radius: var(--radius);
-    padding: 1.25rem 1.5rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1rem;
   }
 </style>
