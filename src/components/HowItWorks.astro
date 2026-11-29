@@ -2,25 +2,25 @@
 const steps = [
   {
     n: '01',
-    cmd: 'record',
+    cmd: 'recorder module',
     title: 'Record',
     body: 'A small module in your legacy app records real requests and responses on staging. Secrets and personal data are scrubbed when they are recorded, not later.',
   },
   {
     n: '02',
-    cmd: 'migrate',
+    cmd: '$ quelvo migrate',
     title: 'Migrate',
     body: 'Repeatable codemods make the mechanical changes: project files, packages, namespaces, web.config to appsettings.json. Engineers handle the judgment calls.',
   },
   {
     n: '03',
-    cmd: 'replay',
+    cmd: '$ quelvo replay',
     title: 'Replay',
     body: 'The recorded requests go to both apps, each starting from the same database state. Responses and database side effects are compared.',
   },
   {
     n: '04',
-    cmd: 'report',
+    cmd: '$ quelvo report',
     title: 'Prove',
     body: 'A confidence report lists every difference: open, accepted with a written reason, or known noise such as dates and server headers.',
   },
@@ -42,7 +42,7 @@ const steps = [
           <li class="step">
             <div class="step-top mono">
               <span class="n">{s.n}</span>
-              <span class="cmd">$ quelvo {s.cmd}</span>
+              <span class="cmd">{s.cmd}</span>
             </div>
             <h3>{s.title}</h3>
             <p>{s.body}</p>
