@@ -1,4 +1,5 @@
 // Prices from the quelvo repo, docs/business.md. Fixed quotes follow an assessment.
+// Medium apps show the floor only; the upper end of business.md's range is internal (decided 2026-11-28).
 export interface Offer {
   name: string;
   price: string;
@@ -20,7 +21,7 @@ export const offers: Offer[] = [
   },
   {
     name: 'Medium app',
-    price: '$15K–$75K',
+    price: 'from $15,000',
     detail: 'EF6, authentication, several projects. Fixed quote after the assessment.',
   },
   {
