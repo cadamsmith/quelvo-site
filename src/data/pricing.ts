@@ -29,9 +29,3 @@ export const offers: Offer[] = [
     detail: 'Web Forms, bigger estates, the hard parts.',
   },
 ];
-
-export const ongoing: Offer = {
-  name: 'Ongoing verification',
-  price: '$1K–$3K / month',
-  detail: 'The replay suite runs on every deploy, and we keep it up to date.',
-};
