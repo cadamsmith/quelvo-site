@@ -1,4 +1,4 @@
-# quelvo-site
+# 🔁 quelvo
 
 The public site for Quelvo: legacy ASP.NET MVC 5 and Web Forms apps migrated to ASP.NET Core on .NET 10, with a
 replay that shows the new app behaves like the old one.
