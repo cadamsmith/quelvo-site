@@ -4,7 +4,7 @@ The public site for Quelvo: legacy ASP.NET MVC 5 and Web Forms apps migrated to 
 replay that shows the new app behaves like the old one.
 
 This is **v0.1, a work in progress**. The build strip at the top of the page shows what is live and what is queued
-(case studies and the free blocker scan come next). Its status comes from `src/data/sections.ts`.
+(the free blocker scan comes next). Its status comes from `src/data/sections.ts`.
 
 The strip tracks the site. The product's own status is the "early access" line in the hero
 (`src/components/Hero.astro`): keep it in step with what Quelvo can actually do, and change it when Web Forms replay ships.
@@ -23,7 +23,8 @@ npm run build     # static output in dist/
 ## Rules for content
 
 - **Every number comes from a real run.** Today that is the eShopModernizing (MVC) replay; its numbers live in
-  `src/data/report.ts` with their source. No invented stats, logos, testimonials or benchmarks. A placeholder is
+  `src/data/report.ts` with their source. The case study's live in `src/data/case-study.ts`; its text is approved
+  in the quelvo repo first (`docs/case-studies/`, quelvo ADR 0050). No invented stats, logos, testimonials or benchmarks. A placeholder is
   marked as a placeholder.
 - No customer code, no secrets. Nothing in this repo is confidential.
 
