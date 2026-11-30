@@ -14,7 +14,7 @@ export const sections: Section[] = [
   { id: 'problem', label: 'problem', status: 'shipped' },
   { id: 'how-it-works', label: 'how-it-works', status: 'shipped' },
   { id: 'report', label: 'sample-report', status: 'shipped' },
+  { id: 'case-studies', label: 'case-studies', status: 'shipped' },
   { id: 'pricing', label: 'pricing', status: 'shipped' },
-  { id: 'case-studies', label: 'case-studies', status: 'queued' },
   { id: 'scanner', label: 'blocker-scanner', status: 'queued' },
 ];
