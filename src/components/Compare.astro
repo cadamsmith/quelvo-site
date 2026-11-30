@@ -13,11 +13,11 @@ const sources = {
 const points = [
   {
     title: 'Already migrating with them? Keep going.',
-    body: 'Replay checks what the apps do, not who changed the code. It can verify a migration done by Copilot, AWS Transform, your own team or a freelancer. Ask about it when you book an assessment.',
+    body: 'Replay checks what the apps do, not who changed the code. It can verify an MVC or Web API migration done by Copilot, AWS Transform, your own team or a freelancer. Their Web Forms output is Blazor Server, which talks over a live connection that HTTP replay can't compare.',
   },
   {
     title: 'Your real traffic, not generated tests.',
-    body: 'Generated tests check what a model expects the code to do. Replay sends the requests your users actually made to both apps, each starting from the same database state, and compares the responses and the database changes.',
+    body: 'Generated tests check what a model expects the code to do. Replay sends the real requests recorded on your legacy app to both apps, each starting from the same database state, and compares the responses and the database changes.',
   },
   {
     title: 'Every difference, written down.',
@@ -35,7 +35,7 @@ const points = [
     <p class="eyebrow">why not just use an AI tool</p>
     <h2 class="section-title">Copilot and AWS Transform get it to build. I check it behaves the same.</h2>
     <p class="lede">
-      Microsoft's Copilot upgrade agent and AWS Transform are free, and they're good at the mechanical work. Both check
+      Microsoft's Copilot upgrade agent and AWS Transform automate the mechanical work well. Both check
       that the code builds and the tests pass. Copilot can generate tests before the upgrade. AWS generates them after
       and says they "do not validate original code functionality in the modernized code." Most legacy apps don't have
       many tests to begin with.
