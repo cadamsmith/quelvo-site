@@ -20,13 +20,20 @@ const sample = [
       <p class="tag mono">ASP.NET MVC 5 &amp; Web Forms → ASP.NET Core on .NET 10</p>
       <h1>Your legacy app, on modern .NET. <span class="hl">Proven, request by request.</span></h1>
       <p class="sub">
-        We migrate your .NET Framework web app, then prove it: we record real traffic on the old app, replay it
+        I migrate your .NET Framework web app, then prove it: I record real traffic on the old app, replay it
         against the new one, and show you every difference.
       </p>
       <div class="actions">
         <a class="btn btn-primary" href={links.contact}>Book an assessment</a>
         <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
       </div>
+      <p class="byline">
+        <span class="by mono">built by <a href={links.contact}>{links.owner}</a></span>
+        <span>
+          Quelvo isn't a startup. It's a tool I built and use on my own migration work, and I'm taking on consulting
+          clients now.
+        </span>
+      </p>
       <p class="status">
         <span class="status-tag mono">early access</span>
         MVC 5 migrations are verified by replay today. Web Forms replay is in progress.
@@ -114,8 +121,31 @@ const sample = [
     margin-top: 2rem;
   }
 
+  .byline {
+    margin-top: 2rem;
+    padding: 0.875rem 1rem;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--green);
+    border-radius: 8px;
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+    max-width: 38rem;
+  }
+
+  .by {
+    font-size: 0.8125rem;
+    color: var(--muted);
+  }
+
+  .by a {
+    font-weight: 700;
+  }
+
   .status {
-    margin-top: 1.5rem;
+    margin-top: 1.25rem;
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
