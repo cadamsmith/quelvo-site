@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import BuildStrip from '../../components/BuildStrip.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { caseStudy as cs } from '../../data/case-study';
@@ -12,7 +11,6 @@ import { links } from '../../data/links';
   title="Case study: eShopModernizing (MVC) to .NET 10 · Quelvo"
   description={`Microsoft's eShopModernizing MVC app on ASP.NET Core and .NET 10: the smoke tests passed, and replay found ${cs.foundByComparing.length} changes they missed. ${report.requestsReplayed} requests replayed, ${report.openDifferences} open differences.`}
 >
-  <BuildStrip />
   <Header />
   <main id="main" class="wrap article">
     <p class="eyebrow">case study</p>

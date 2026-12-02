@@ -3,10 +3,7 @@
 The public site for Quelvo: legacy ASP.NET MVC 5 and Web Forms apps migrated to ASP.NET Core on .NET 10, with a
 replay that shows the new app behaves like the old one.
 
-This is **v0.1, a work in progress**. The build strip at the top of the page shows what is live and what is queued.
-Its status comes from `src/data/sections.ts`.
-
-The strip tracks the site. The product's own status is the "early access" line in the hero
+This is **v0.1** (`src/data/site.ts`). The product's status is the "early access" line in the hero
 (`src/components/Hero.astro`): keep it in step with what Quelvo can actually do, and change it when Web Forms replay ships.
 
 ## Develop
