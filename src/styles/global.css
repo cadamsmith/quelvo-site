@@ -16,7 +16,6 @@
 
   --max: 72rem;
   --radius: 10px;
-  --strip-h: 2.5rem;
 
   color-scheme: dark;
 }
@@ -28,7 +27,7 @@
 }
 
 html {
-  scroll-padding-top: calc(var(--strip-h) + 1rem);
+  scroll-padding-top: 1rem;
   -webkit-text-size-adjust: 100%;
 }
 
