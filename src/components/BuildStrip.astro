@@ -27,7 +27,7 @@ const shipped = sections.filter((s) => s.status === 'shipped').length;
     </ol>
 
     <p class="count">
-      <span class="count-num">{shipped}/{sections.length}</span> sections live<span class="count-rest">, rest queued</span>
+      <span class="count-num">{shipped}/{sections.length}</span> sections live{shipped < sections.length && <span class="count-rest">, rest queued</span>}
     </p>
   </div>
   <div class="progress" aria-hidden="true">
