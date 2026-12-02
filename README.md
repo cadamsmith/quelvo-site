@@ -24,8 +24,8 @@ npm test          # blocker scan: same findings as quelvo scan on the shared cas
 ## Free blocker scan
 
 `src/components/Scanner.astro` runs entirely in the browser: pasted text is never sent anywhere, and nothing on the
-page records it. The matcher (`src/lib/blocker-scan.ts`) reads package ids, element and attribute names and counts,
-never setting values. Its rules and test cases are data copied from the quelvo repo (`src/data/blocker-scan/`).
+page records it. Results show package ids and versions, module names and the authentication mode; never keys,
+connection strings or app settings (`src/lib/blocker-scan.ts`, tested in `test/`). Its rules and test cases are data copied from the quelvo repo (`src/data/blocker-scan/`).
 
 ## Rules for content
 

@@ -1,6 +1,7 @@
 // The free blocker scan: a port of the package and single-file web.config checks of `quelvo scan`
 // (quelvo ADR 0056). The rules are data in src/data/blocker-scan/rules.json; this file only matches them.
-// It reads element and attribute names, package ids and versions, and counts. It never reads setting values.
+// Findings carry package ids and versions, module names and the authentication mode: never keys, connection
+// strings or app settings.
 // Parity with the real analyzers is checked by test/blocker-scan.test.ts on the cases in src/data/blocker-scan/cases.
 
 export type Severity = 'Info' | 'Low' | 'Medium' | 'High';

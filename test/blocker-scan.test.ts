@@ -45,9 +45,12 @@ test('a file that is not XML is unreadable, not clean', () => {
   assert.deepEqual(result.findings, []);
 });
 
-test('setting values never reach a finding', () => {
+test('keys, connection strings and app settings never reach a finding', () => {
   const secret = 'value-that-must-not-appear';
-  const web = `<configuration><system.web>
+  const web = `<configuration>
+    <connectionStrings><add name="Main" connectionString="${secret}" /></connectionStrings>
+    <appSettings><add key="ApiKey" value="${secret}" /></appSettings>
+    <system.web>
     <machineKey validationKey="${secret}" />
     <authentication mode="Forms"><forms name="${secret}" /></authentication>
     <membership defaultProvider="${secret}" />
