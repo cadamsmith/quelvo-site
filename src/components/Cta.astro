@@ -9,9 +9,7 @@ import { links } from '../data/links';
     <p class="lede">One day of assessment, a list of blockers, and a fixed quote.</p>
     <div class="actions">
       <a class="btn btn-primary" href={links.contact}>Book an assessment</a>
-      <span class="soon mono">
-        Free blocker scan <span class="pill">coming soon</span>
-      </span>
+      <a class="btn btn-ghost" href="/#scanner">Run the free blocker scan</a>
     </div>
   </div>
 </section>
@@ -65,19 +63,4 @@ import { links } from '../data/links';
     margin-top: 2rem;
   }
 
-  .soon {
-    font-size: 0.8125rem;
-    color: var(--muted);
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-
-  .pill {
-    color: var(--amber);
-    border: 1px solid rgb(251 191 36 / 0.4);
-    border-radius: 999px;
-    padding: 0.15rem 0.6rem;
-    font-size: 0.75rem;
-  }
 </style>

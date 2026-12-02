@@ -3,8 +3,8 @@
 The public site for Quelvo: legacy ASP.NET MVC 5 and Web Forms apps migrated to ASP.NET Core on .NET 10, with a
 replay that shows the new app behaves like the old one.
 
-This is **v0.1, a work in progress**. The build strip at the top of the page shows what is live and what is queued
-(the free blocker scan comes next). Its status comes from `src/data/sections.ts`.
+This is **v0.1, a work in progress**. The build strip at the top of the page shows what is live and what is queued.
+Its status comes from `src/data/sections.ts`.
 
 The strip tracks the site. The product's own status is the "early access" line in the hero
 (`src/components/Hero.astro`): keep it in step with what Quelvo can actually do, and change it when Web Forms replay ships.
@@ -18,7 +18,14 @@ npm ci
 npm run dev       # local dev server
 npm run check     # astro check (types and templates)
 npm run build     # static output in dist/
+npm test          # blocker scan: same findings as quelvo scan on the shared cases
 ```
+
+## Free blocker scan
+
+`src/components/Scanner.astro` runs entirely in the browser: pasted text is never sent anywhere, and nothing on the
+page records it. Results show package ids and versions, module names and the authentication mode; never keys,
+connection strings or app settings (`src/lib/blocker-scan.ts`, tested in `test/`). Its rules and test cases are data copied from the quelvo repo (`src/data/blocker-scan/`).
 
 ## Rules for content
 
