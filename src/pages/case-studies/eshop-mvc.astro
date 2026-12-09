@@ -4,7 +4,6 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { caseStudy as cs } from '../../data/case-study';
 import { report } from '../../data/report';
-import { links } from '../../data/links';
 ---
 
 <Base
@@ -183,8 +182,7 @@ import { links } from '../../data/links';
 
     <h2>Sources</h2>
     <p class="note">
-      The evidence is in Quelvo's private repositories, so it's cited here as plain text. <a href={links.contact}>Ask</a>,
-      and I'll walk you through it.
+      The evidence is in Quelvo's repositories, which aren't public yet, so it's cited here as plain text.
     </p>
     <div class="table-wrap">
       <table class="sources">
@@ -203,8 +201,8 @@ import { links } from '../../data/links';
     </div>
 
     <div class="actions">
-      <a class="btn btn-primary" href={links.contact}>Book an assessment</a>
-      <a class="btn btn-ghost" href="/#pricing">See pricing</a>
+      <a class="btn btn-primary" href="/#scanner">Run the free blocker scan</a>
+      <a class="btn btn-ghost" href="/#how-it-works">See how it works</a>
     </div>
   </main>
   <Footer />

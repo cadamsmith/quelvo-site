@@ -3,7 +3,7 @@
 The public site for Quelvo: legacy ASP.NET MVC 5 and Web Forms apps migrated to ASP.NET Core on .NET 10, with a
 replay that shows the new app behaves like the old one.
 
-This is **v0.1** (`src/data/site.ts`). The product's status is the "early access" line in the hero
+This is **v0.1** (`src/data/site.ts`). The product's status is the "coming soon" line in the hero
 (`src/components/Hero.astro`): keep it in step with what Quelvo can actually do, and change it when Web Forms replay ships.
 
 ## Develop
@@ -39,5 +39,5 @@ Cloudflare Workers (static assets only, no Worker script), connected to this rep
 
 ## Licence
 
-Code: [MIT](LICENSE). Content (copy, pricing, report text): © Quelvo, all rights reserved. See
+Code: [MIT](LICENSE). Content (copy, report text): © Quelvo, all rights reserved. See
 [CONTENT-LICENSE.md](CONTENT-LICENSE.md).

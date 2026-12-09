@@ -1,6 +1,4 @@
 ---
-import { links } from '../data/links';
-
 // What Copilot and AWS Transform check comes from their own docs, read 2026-11-30.
 // The comparison and its sources are kept in the quelvo repo (docs/market.md, ADR 0055). Re-check before changing it.
 const sources = {
@@ -24,8 +22,8 @@ const points = [
     body: "The report lists each difference as open, accepted with a written reason, or known noise. Anything the recording didn't reach is listed as not compared, not counted as passed.",
   },
   {
-    title: 'Prices and proof in public.',
-    body: 'Prices are on this page, with no scoping call needed to see them. The eShopModernizing case study shows a real replay, with its numbers and its limits.',
+    title: 'Proof in public.',
+    body: 'The eShopModernizing case study shows a real replay, with its numbers and its limits.',
   },
 ];
 ---
@@ -33,7 +31,7 @@ const points = [
 <section id="compare" class="section">
   <div class="wrap">
     <p class="eyebrow">why not just use an AI tool</p>
-    <h2 class="section-title">Copilot and AWS Transform get it to build. I check it behaves the same.</h2>
+    <h2 class="section-title">Copilot and AWS Transform get it to build. Quelvo checks it behaves the same.</h2>
     <p class="lede">
       Microsoft's Copilot upgrade agent and AWS Transform automate the mechanical work well. Both check
       that the code builds and the tests pass. Copilot can generate tests before the upgrade. AWS generates them after
@@ -55,8 +53,7 @@ const points = [
     <p class="sources">
       From each vendor's own documentation, read {sources.checkedOn}:
       <a href={sources.copilot}>GitHub Copilot upgrade for .NET</a>,
-      <a href={sources.aws}>AWS Transform for .NET</a>. Want me to check a migration you've already done?
-      <a href={links.contact}>Book an assessment</a>.
+      <a href={sources.aws}>AWS Transform for .NET</a>.
     </p>
   </div>
 </section>
