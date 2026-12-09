@@ -108,6 +108,36 @@
       "severity": "High",
       "title": "Web API OData → ASP.NET Core OData (different routing)",
       "message": "ASP.NET Core OData (Microsoft.AspNetCore.OData) is a different package with its own routing, EDM model setup and query options. Feeds have to be rewritten, and their URLs, metadata documents and paging links compared by replay, not assumed."
+    },
+    {
+      "ruleId": "QV1012",
+      "packageIds": [
+        "Ninject.MVC5",
+        "Ninject.MVC3",
+        "Ninject.Web",
+        "Ninject.Web.Common.WebHost",
+        "Ninject.Web.WebApi",
+        "Ninject.Web.WebApi.WebHost"
+      ],
+      "versionPrefix": null,
+      "severity": "Medium",
+      "title": "Ninject web integration → built-in DI",
+      "message": "Ninject's MVC, Web API and WebHost integration packages target .NET Framework only, and Ninject has no ASP.NET Core integration of its own. Move the registrations to Microsoft.Extensions.DependencyInjection with their lifetimes (per-request becomes Scoped), and replace the NinjectWebCommon bootstrapper with Program.cs."
+    },
+    {
+      "ruleId": "QV1013",
+      "packageIds": [
+        "Autofac.Mvc5",
+        "Autofac.WebApi2",
+        "Autofac.Mvc5.Owin",
+        "Autofac.WebApi2.Owin",
+        "Autofac.Owin",
+        "Autofac.Web"
+      ],
+      "versionPrefix": null,
+      "severity": "Low",
+      "title": "Autofac web integration → Autofac.Extensions.DependencyInjection",
+      "message": "Autofac's MVC 5, Web API 2, OWIN and Web Forms integration packages target .NET Framework only; Autofac itself runs on modern .NET. Keep the container and its modules through Autofac.Extensions.DependencyInjection. InstancePerRequest() throws on ASP.NET Core and becomes InstancePerLifetimeScope(); controllers are created by ASP.NET Core, not by RegisterControllers()."
     }
   ],
   "webConfigRules": [

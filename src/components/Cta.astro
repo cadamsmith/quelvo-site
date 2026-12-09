@@ -1,15 +1,18 @@
 ---
-import { links } from '../data/links';
 ---
 
 <section id="contact" class="section cta">
   <div class="wrap cta-inner">
     <p class="prompt mono" aria-hidden="true">$ quelvo scan your-app<span class="caret"></span></p>
-    <h2 class="section-title">Find out what your migration really takes.</h2>
-    <p class="lede">One day of assessment, a list of blockers, and a fixed quote.</p>
+    <p class="soon mono">coming soon</p>
+    <h2 class="section-title">Built in the open.</h2>
+    <p class="lede">
+      MVC 5 migrations are verified by replay today, and Web Forms replay is next. Until then, see what's in your app's
+      way.
+    </p>
     <div class="actions">
-      <a class="btn btn-primary" href={links.contact}>Book an assessment</a>
-      <a class="btn btn-ghost" href="/#scanner">Run the free blocker scan</a>
+      <a class="btn btn-primary" href="/#scanner">Run the free blocker scan</a>
+      <a class="btn btn-ghost" href="/case-studies/eshop-mvc">Read the case study</a>
     </div>
   </div>
 </section>
@@ -25,6 +28,15 @@ import { links } from '../data/links';
   .cta .section-title,
   .cta .lede {
     margin-inline: auto;
+  }
+
+  .soon {
+    color: var(--amber);
+    border: 1px solid rgb(251 191 36 / 0.4);
+    border-radius: 999px;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.75rem;
+    margin-bottom: 1rem;
   }
 
   .prompt {
