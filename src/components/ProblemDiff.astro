@@ -14,6 +14,8 @@ const lines = [
 ] as const;
 
 const sign = { ctx: ' ', del: '-', add: '+' } as const;
+
+import { missingId } from '../data/missing-id';
 ---
 
 <section id="problem" class="section">
@@ -45,9 +47,76 @@ const sign = { ctx: ' ', del: '-', add: '+' } as const;
       <figcaption id="diff-caption">Example of a known behaviour change, not a client's code.</figcaption>
     </figure>
   </div>
+
+  <div class="wrap grid second">
+    <div>
+      <h3 class="example-title">A request that used to fail now quietly succeeds.</h3>
+      <p class="lede">
+        Found by replaying a recorded session against both apps. The action takes a required <code>int id</code>, and
+        the request has none. MVC 5 refused to run it, so the request failed. ASP.NET Core passed <code>0</code> and ran
+        it, so the same request now answers 200.
+      </p>
+      <ul class="points">
+        <li>Here <code>0</code> matched nothing. Elsewhere it can match a real record, or be written somewhere.</li>
+        <li>In this run, the legacy app reported the error and mailed it. The migrated app told no one.</li>
+      </ul>
+      <p class="fixed">
+        Quelvo now keeps MVC 5's behaviour, and the same replay comes back clean: {missingId.afterFix.clean} of
+        {missingId.afterFix.of} requests with no meaningful difference.
+      </p>
+    </div>
+
+    <figure class="diff" aria-labelledby="replay-caption">
+      <div class="diff-head mono">
+        <span>{missingId.request} <span class="muted">(no id)</span></span>
+        <span class="legend">
+          <span class="l-del">− MVC 5</span>
+          <span class="l-add">+ ASP.NET Core</span>
+        </span>
+      </div>
+      <pre
+        class="diff-body"><code>{missingId.rows.map((r) => <><span class="ln ctx"><span class="sign" aria-hidden="true"> </span>{r.field}{'\n'}</span><span class="ln del"><span class="sign" aria-hidden="true">-</span><span class="sr-only">MVC 5: </span>{r.legacy}{'\n'}</span><span class="ln add"><span class="sign" aria-hidden="true">+</span><span class="sr-only">ASP.NET Core: </span>{r.migrated}{'\n'}</span></>)}</code></pre>
+      <figcaption id="replay-caption">
+        From a real replay run of Marlowe Fleet, an app invented for Quelvo's tests, migrated by Quelvo before this fix.
+      </figcaption>
+    </figure>
+  </div>
 </section>
 
 <style>
+  .second {
+    margin-top: clamp(3rem, 6vw, 5rem);
+  }
+
+  .example-title {
+    margin: 0;
+    font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+    color: var(--text);
+  }
+
+  .second .lede code,
+  .fixed {
+    color: var(--text);
+  }
+
+  .second .lede code {
+    font-size: 0.875em;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 0.05em 0.35em;
+  }
+
+  .fixed {
+    margin: 1.5rem 0 0;
+    padding-left: 1.5rem;
+    border-left: 2px solid var(--green);
+  }
+
+  .muted {
+    color: var(--muted);
+  }
+
   .grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
