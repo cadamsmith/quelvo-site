@@ -1,4 +1,11 @@
 ---
+const sections = [
+  { href: '/#how-it-works', label: 'How it works' },
+  { href: '/#compare', label: 'Why Quelvo' },
+  { href: '/#report', label: 'Sample report' },
+  { href: '/#case-studies', label: 'Case study' },
+  { href: '/#scanner', label: 'Free scan' },
+];
 ---
 
 <header class="top">
@@ -6,17 +13,29 @@
     <a href="/" class="logo" aria-label="Quelvo home">
       <span class="logo-mark" aria-hidden="true">q</span>quelvo
     </a>
-    <nav aria-label="Main">
+    <nav class="wide" aria-label="Main">
       <ul>
-        <li><a href="/#how-it-works">How it works</a></li>
-        <li><a href="/#compare">Why Quelvo</a></li>
-        <li><a href="/#report">Sample report</a></li>
-        <li><a href="/#case-studies">Case study</a></li>
-        <li><a href="/#scanner">Free scan</a></li>
+        {sections.map((s) => <li><a href={s.href}>{s.label}</a></li>)}
       </ul>
     </nav>
+    {/* Phones: the same links behind a disclosure, no JavaScript. Only one of the two navs is ever displayed. */}
+    <details class="narrow">
+      <summary>Menu</summary>
+      <nav aria-label="Main">
+        <ul>
+          {sections.map((s) => <li><a href={s.href}>{s.label}</a></li>)}
+        </ul>
+      </nav>
+    </details>
   </div>
 </header>
+
+<script>
+  // Close the phone menu once a section is picked; the links stay on this page, so nothing else would close it.
+  document.querySelectorAll<HTMLAnchorElement>('.narrow a').forEach((a) =>
+    a.addEventListener('click', () => a.closest('details')?.removeAttribute('open')),
+  );
+</script>
 
 <style>
   .top {
@@ -75,9 +94,73 @@
     color: var(--text);
   }
 
+  .top-inner {
+    position: relative;
+  }
+
+  .narrow {
+    display: none;
+  }
+
   @media (max-width: 40rem) {
-    nav li:not(:last-child) {
+    .wide {
       display: none;
     }
+
+    .narrow {
+      display: block;
+    }
+  }
+
+  summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 0.75rem;
+    color: var(--text);
+    font-size: 0.9375rem;
+    cursor: pointer;
+    list-style: none;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary::after {
+    content: '';
+    width: 0.4rem;
+    height: 0.4rem;
+    margin-left: 0.5rem;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+  }
+
+  details[open] summary::after {
+    transform: translateY(2px) rotate(-135deg);
+  }
+
+  .narrow nav {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 0.25rem);
+    z-index: 10;
+    min-width: 12rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.375rem;
+  }
+
+  .narrow ul {
+    flex-direction: column;
+  }
+
+  .narrow nav a {
+    display: flex;
+    color: var(--text);
   }
 </style>
