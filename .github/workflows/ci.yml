@@ -19,8 +19,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      # Builds the site too: some tests read dist/.
       - run: npm test
-      - run: npm run build
       - name: Check links in the built site
         uses: lycheeverse/lychee-action@v2
         with:

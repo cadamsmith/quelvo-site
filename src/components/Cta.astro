@@ -1,4 +1,5 @@
 ---
+import { links } from '../data/links';
 ---
 
 <section id="contact" class="section cta">
@@ -12,12 +13,21 @@
     </p>
     <div class="actions">
       <a class="btn btn-primary" href="/#scanner">Run the free blocker scan</a>
-      <a class="btn btn-ghost" href="/case-studies/eshop-mvc">Read the case study</a>
+      <a class="btn btn-ghost" href="/case-studies/eshop-mvc/">Read the case study</a>
     </div>
+    <p class="contact">
+      Want to hear when it's ready, or have an app you'd like checked? <a href={links.contact}>Get in touch</a>.
+    </p>
   </div>
 </section>
 
 <style>
+  .contact {
+    margin-top: 1.75rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
   .cta-inner {
     text-align: center;
     display: flex;

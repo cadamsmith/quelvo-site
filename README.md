@@ -15,7 +15,8 @@ npm ci
 npm run dev       # local dev server
 npm run check     # astro check (types and templates)
 npm run build     # static output in dist/
-npm test          # blocker scan: same findings as quelvo scan on the shared cases
+npm test          # builds, then: blocker scan parity with quelvo scan, no words glued together, sitemap, link preview
+npm run og        # re-render public/og.png (the link preview) after src/data/report.ts changes; needs Google Chrome
 ```
 
 ## Free blocker scan
